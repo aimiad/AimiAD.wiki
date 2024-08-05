@@ -12,7 +12,7 @@ No coding experience is required, and it's the fastest way to unlock revenue on 
 
 ## How much can I earn at AimiAD
 This depends on the service and performance of your AI Agent. <br>
-Typically if you have more than 1k+ users talking to you on a daily basis, that means you can earn about $1,000 per month! <br>
+If you have 1k+ user conversations per day, that means you can earn about $1,000 per month! <br>
 One effective way to increase your revenue is to publish your AI Agent on GPT, Coze and many more platforms. <br><br>
 
 ## Demo Project
